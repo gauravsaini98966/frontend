@@ -8,7 +8,7 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import "./App.css";
 import ErrorMessage from "./Components/ErrorMessage";
 import FoodItems from "./Components/FoodItems";
-
+import Form from "./Components/form"
 
 
 function App() {
@@ -36,6 +36,7 @@ function App() {
 
   return (
     <>
+      <Form />
       {/* {docter.map((item) => (
         <div key={item.id}>
           <p>{item.name}</p>
@@ -44,7 +45,7 @@ function App() {
         </div> */}
 
       {/* ))} */}
-      <div>
+      {/* <div>
         <input type="text" placeholder="search... " value={search} onChange={(e) => setSearch(e.target.value)} />
         {filteredData.length > 0 ? (
           filteredData.map((item) => (
@@ -53,7 +54,7 @@ function App() {
         ) : (
           <p>No results found</p>
         )}
-      </div>
+      </div> */}
 
     </>
   );
